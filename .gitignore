@@ -15,3 +15,11 @@ wheels/
 
 # Secrets
 .env
+
+# Local agent output (reports are published to GitHub under reports/)
+notebooks/agent_output/
+
+# Course materials and personal study notes kept out of the public repo
+notebooks/ETPUserManual.pdf
+notebooks/Words as Vectors.ipynb
+notebooks/*_Code_Review_Notes.md

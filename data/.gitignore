@@ -4,3 +4,8 @@
 *.xlsx
 !.gitignore
 MNIST/
+# Course materials (assignment specs, class notebooks); keep local
+*.pdf
+*.html
+*.ipynb
+assignment 2 refrence/
